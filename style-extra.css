@@ -1,0 +1,18 @@
+/* === GOOGLE FONTS FALLBACK === */
+/* Loaded via HTML <link> */
+
+/* ===== ANIMATIONS SUPPLEMENT ===== */
+
+/* Stagger for cert cards */
+.cert-card:nth-child(1) { transition-delay: 0.0s; }
+.cert-card:nth-child(2) { transition-delay: 0.1s; }
+.cert-card:nth-child(3) { transition-delay: 0.2s; }
+.cert-card:nth-child(4) { transition-delay: 0.3s; }
+.cert-card:nth-child(5) { transition-delay: 0.4s; }
+.cert-card:nth-child(6) { transition-delay: 0.5s; }
+
+/* Loading shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
